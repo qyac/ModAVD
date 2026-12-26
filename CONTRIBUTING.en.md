@@ -29,7 +29,7 @@ Issues, PRs, comments and commit messages can be in English or Chinese.
 
 For example, where you submit a change to the new engine’s game window depends on which program you’re changing.
 
-- Fishtank, the window program for Windows and Linux, is built from the emulator source. Submit a patch as described in [incoming/README.md](incoming/README.md).
+- Fishtank, the window program for Windows and Linux, is built from the emulator source. Put the patch in `incoming/window/<topic>/` as described in [incoming/README.md](incoming/README.md).
 - For the [native NextDisplay window prototype](ports/macos/next-display/README.md) on macOS, edit the source under `ports/macos/next-display/` in this repository. If the change affects communication with the manager, also check the [window protocol and replay fixtures](tests/contracts/window/v1/README.md). Both guides are in Chinese.
 - To change how the manager starts and connects to the window, see the [window code in ModAVDManager](https://github.com/ModAVD/ModAVDManager/tree/main/internal/emu/window) and open a PR in that repository.
 

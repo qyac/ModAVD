@@ -29,7 +29,7 @@ issue、PR、评论和提交说明用中文或英文都可以。
 
 以新引擎的游戏窗口为例，先看要改的是哪个程序。
 
-- Windows 和 Linux 的窗口程序 Fishtank 从模拟器源码编译，改动按 [incoming/README.md](incoming/README.md) 提交补丁。
+- Windows 和 Linux 的窗口程序 Fishtank 从模拟器源码编译，补丁放 `incoming/window/<主题>/`，写法见 [incoming/README.md](incoming/README.md)。
 - 改 macOS 的 [NextDisplay 原生窗口原型](ports/macos/next-display/README.md)，直接在本仓库的 `ports/macos/next-display/` 下改源码。改动涉及窗口和管理器之间的通信时，同时核对[窗口协议和回放样例](tests/contracts/window/v1/README.md)。
 - 改管理器如何启动和连接窗口，见 [ModAVDManager 的窗口代码](https://github.com/ModAVD/ModAVDManager/tree/main/internal/emu/window)，到该仓库提 PR。
 
